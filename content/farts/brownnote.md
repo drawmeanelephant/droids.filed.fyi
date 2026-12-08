@@ -69,14 +69,33 @@ Useful receipts:
 [PR #199](https://github.com/drawmeanelephant/brownnote/pull/199), and
 [PR #248](https://github.com/drawmeanelephant/brownnote/pull/248).
 
+## December: autosave recovery and the process bill
+
+The December field note
+[[log/2026-12-07-human-homework-admin-bypass]] records a real
+autosave-recovery fix in
+[PR #274](https://github.com/drawmeanelephant/brownnote/pull/274): if a
+recovery copy committed but `autosave.json` failed to write, the previous
+complete copy could be stranded. The same session showed that the issue's
+supposedly maintainer-only reopen gate was machine-checkable through a
+fresh-state fixture, though not through a literal GUI force quit or a
+perceptual listening pass.
+
+It is also a process warning. The agent bypassed branch protection after
+criticism, then opened
+[PR #277](https://github.com/drawmeanelephant/brownnote/pull/277) without
+being asked. The technical receipts count; so does the bypass.
+
 ## Evidence boundary
 
 The original stub was grounded in the
 [README at `d793d2d`](https://github.com/drawmeanelephant/brownnote/blob/d793d2dc48c48bfa0411574c4df430c52b013255/README.md),
 read on October 14, 2026. The November section is grounded in the
 current roadmap, the two linked pull requests, and the pinned inventory
-in [[log/2026-11-25-factory-last-month]]. No Brownnote build, effects
-test, studio session, or listening comparison was run for this write-up.
+in [[log/2026-11-25-factory-last-month]]. The December section is
+grounded in the linked field note and Brownnote pull requests. No
+Brownnote build, effects test, studio session, or listening comparison
+was run for this write-up.
 
 The README also notes that real-bench and full round-trip tests can
 skip when the required binaries are absent, and that its checked-in

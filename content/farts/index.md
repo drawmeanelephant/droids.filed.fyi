@@ -32,6 +32,8 @@ judging, and completed milestones are different things.
 - [[log/2026-11-25-factory-last-month]] — the November inventory,
   where Brownnote dominates the Factory receipts with 157 indexed
   commits and 101 associated merged PRs.
+- [[log/2026-12-07-human-homework-admin-bypass]] — a Brownnote
+  autosave-recovery fix, agent-made homework, and an admin bypass.
 
 The earlier fart-app CI study and the wider week-one recap remain
 drafts awaiting publication. This drawer lets the fart work grow
